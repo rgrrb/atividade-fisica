@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saúde em Movimento - Educação Física</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">O Poder do Movimento</h1>
+            <p class="hero-subtitle">Descubra os benefícios transformadores do exercício físico e como ele pode revolucionar sua saúde e bem-estar.</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="beneficios" class="content-section">
+            <h2 class="section-title">Por que se Exercitar?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <h3>Saúde Mental</h3>
+                    <p>A prática regular de exercícios libera endorfinas, que atuam como analgésicos naturais e antidepressivos, reduzindo o estresse, a ansiedade e melhorando o humor.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>Mais Energia</h3>
+                    <p>Pode parecer contraditório, mas gastar energia se exercitando aumenta sua capacidade cardiovascular, resultando em mais vigor e disposição para as tarefas do dia a dia.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>Sono de Qualidade</h3>
+                    <p>A atividade física ajuda a regular os ciclos de sono, promovendo um descanso mais profundo e reparador, essencial para a recuperação do corpo e da mente.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>Fortalecimento Geral</h3>
+                    <p>Exercícios fortalecem não apenas os músculos, mas também ossos e articulações, prevenindo doenças como a osteoporose e melhorando a postura corporal.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="ipaq" class="interactive-section">
+            <h2 class="section-title">Qual o seu Nível de Atividade Física?</h2>
+            <p class="section-subtitle">Preencha os dados abaixo para uma estimativa baseada no Questionário Internacional de Atividade Física (IPAQ).</p>
+            <div class="ipaq-calculator">
+                <div class="input-group">
+                    <label for="caminhada_dias">Nº de dias que fez <strong>caminhada</strong> por pelo menos 10 min na semana:</label>
+                    <input type="number" id="caminhada_dias" min="0" max="7" placeholder="0 a 7">
+                </div>
+                <div class="input-group">
+                    <label for="caminhada_tempo">Tempo médio por dia em minutos:</label>
+                    <input type="number" id="caminhada_tempo" min="0" placeholder="Ex: 30">
+                </div>
+                <hr>
+                <div class="input-group">
+                    <label for="moderado_dias">Nº de dias que fez atividade <strong>moderada</strong> (levar peso leve, pedalar calmo) por pelo menos 10 min:</label>
+                    <input type="number" id="moderado_dias" min="0" max="7" placeholder="0 a 7">
+                </div>
+                <div class="input-group">
+                    <label for="moderado_tempo">Tempo médio por dia em minutos:</label>
+                    <input type="number" id="moderado_tempo" min="0" placeholder="Ex: 30">
+                </div>
+                <hr>
+                <div class="input-group">
+                    <label for="vigoroso_dias">Nº de dias que fez atividade <strong>vigorosa</strong> (correr, futebol, aeróbica) por pelo menos 20 min:</label>
+                    <input type="number" id="vigoroso_dias" min="0" max="7" placeholder="0 a 7">
+                </div>
+                <div class="input-group">
+                    <label for="vigoroso_tempo">Tempo médio por dia em minutos:</label>
+                    <input type="number" id="vigoroso_tempo" min="0" placeholder="Ex: 45">
+                </div>
+                <button id="calculate-btn">Calcular Classificação</button>
+                <div id="result" class="ipaq-result">
+                    <h3>Seu Resultado:</h3>
+                    <p id="result-text">Preencha os campos e clique em calcular.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="como-comecar" class="content-section">
+            <h2 class="section-title">Comece Hoje Mesmo!</h2>
+            <p class="section-subtitle">Não precisa ser complicado. Comece com exercícios simples e construa o hábito.</p>
+            <div class="start-grid">
+                <div class="exercise-card">
+                    <h3>1. Caminhada</h3>
+                    <p><strong>Como começar:</strong> Comece com 30 minutos, de 3 a 5 dias por semana. Você pode dividir em duas sessões de 15 minutos. O importante é manter um ritmo constante onde você consiga conversar, mas sinta sua respiração um pouco mais ofegante.</p>
+                </div>
+                <div class="exercise-card">
+                    <h3>2. Agachamento Livre</h3>
+                    <p><strong>Como começar:</strong> Use o peso do próprio corpo. Faça 3 séries de 10 a 12 repetições. Mantenha os pés na largura dos ombros, as costas retas e agache como se fosse sentar em uma cadeira, até os joelhos formarem um ângulo de 90 graus.</p>
+                </div>
+                <div class="exercise-card">
+                    <h3>3. Flexão de Braço (Adaptada)</h3>
+                    <p><strong>Como começar:</strong> Se for difícil no chão, comece apoiando os joelhos no solo ou fazendo na parede. Faça 3 séries tentando chegar o mais perto da falha (até não conseguir mais). Esse exercício fortalece peito, ombros e braços.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="copy-right">© 2025 Poder do Movimento | Todos os Direitos Reservados | Desenvolvido por Roger Ribeiro</footer>
+    <script src="script.js"></script>
+</body>
+</html>
