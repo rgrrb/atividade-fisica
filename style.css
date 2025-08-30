@@ -31,12 +31,24 @@ h1, h2, h3 {
     align-items: center;
     text-align: center;
     padding: 0 20px;
+    transition: 0.5s;
+    overflow: hidden;
 }
 
 .hero-content {
     max-width: 800px;
+    transition: 1s;
 }
+.hero-content:hover{
+    transition: 1s;
+    transform: scale(1.02);
 
+}
+.hero-content:hover h1{
+    transition: 0.5s;
+    transform: scale(1.05);
+
+}
 .hero-title {
     font-size: 3.5rem;
     font-weight: 900;
@@ -173,6 +185,7 @@ hr {
     font-weight: 300;
     font-style: italic;
     border-top: 2px solid var(--secundary-color);
+    text-align: center;
 }
 @media (max-width: 768px) {
     .hero {
@@ -181,4 +194,5 @@ hr {
     .hero-title {
         font-size: 2.5rem;
     }
+    
 }
